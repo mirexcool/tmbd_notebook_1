@@ -48,12 +48,12 @@ From the repository root, with the virtual environment activated:
 python -m jupyter lab
 ```
 
-Open `Football_HMM_EWMA_short.ipynb`, select **Python (TMBD Notebook 1)** as the kernel, then choose **Run → Run All Cells**.
+Open `Football_HMM_EWMA.ipynb`, select **Python (TMBD Notebook 1)** as the kernel, then choose **Run → Run All Cells**.
 
 Alternatively, execute the notebook from the terminal:
 
 ```bash
-python -m jupyter nbconvert --to notebook --execute Football_HMM_EWMA_short.ipynb --output Football_HMM_EWMA_executed.ipynb --ExecutePreprocessor.kernel_name=tmbd-notebook-1 --ExecutePreprocessor.timeout=600
+python -m jupyter nbconvert --to notebook --execute Football_HMM_EWMA.ipynb --output Football_HMM_EWMA_executed.ipynb --ExecutePreprocessor.kernel_name=tmbd-notebook-1 --ExecutePreprocessor.timeout=600
 ```
 
 ## Configuration
@@ -64,7 +64,7 @@ The notebook uses three hidden states, EWMA alpha = 0.3, a random seed of 42, an
 
 ```text
 .
-├── Football_HMM_EWMA_short.ipynb
+├── Football_HMM_EWMA.ipynb
 ├── requirements.txt
 ├── README.md
 ├── data/
