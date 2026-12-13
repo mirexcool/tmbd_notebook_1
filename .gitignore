@@ -5,3 +5,7 @@ __pycache__/
 .idea/
 .vscode/
 *.pyc
+
+*.zip
+*_executed.ipynb
+.Rhistory
